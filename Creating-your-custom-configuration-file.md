@@ -25,6 +25,10 @@ public class MyPlugin extends JavaPlugin {
     // Use CustomConfig.JSON to register JSON files.
     exampleYAML = new CustomConfig.YAML(this, "example.yml", true).build();
   }
+
+  public CustomConfig getExampleConfig() {
+    return this.exampleYAML;
+  }
 } 
 ```
 
@@ -39,6 +43,10 @@ public class MyPlugin extends JavaPlugin {
   public void onEnable() {
     // Use CustomJsonConfig to register JSON files.
     exampleYAML = new CustomYamlConfig(this, "example.yml", true).build();
+  }
+
+  public CustomConfig getExampleConfig() {
+    return this.exampleYAML;
   }
 } 
 ```
