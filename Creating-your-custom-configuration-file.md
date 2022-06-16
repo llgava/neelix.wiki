@@ -37,7 +37,7 @@ public class MyPlugin extends JavaPlugin {
 
   @Override
   public void onEnable() {
-    // Use CustomConfig.JSON to register JSON files.
+    // Use CustomJsonConfig to register JSON files.
     exampleYAML = new CustomYamlConfig(this, "example.yml", true).build();
   }
 } 
