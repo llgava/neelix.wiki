@@ -12,6 +12,8 @@ my-plugin-is-amazing: true
 
 When the configuration file is created, it must be registered by the plugin.<br />
 There are two ways to register the created file:
+  * [With static class](#using-static-class)
+  * [With normal class](#using-normal-class)
 
 ### Using static class
 
