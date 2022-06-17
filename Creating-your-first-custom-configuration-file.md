@@ -52,3 +52,5 @@ public class MyPlugin extends JavaPlugin {
   }
 } 
 ```
+
+**Should I include the extension of the file?** Yes.
