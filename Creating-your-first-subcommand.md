@@ -66,6 +66,7 @@ public class MyPlugin extends JavaPlugin {
 } 
 ```
 
+You don't need to pass any parameter to the subcommand constructor.
 Don't forget to register the command on plugin.yml
 
 ## Registering parent command plugin.yml
