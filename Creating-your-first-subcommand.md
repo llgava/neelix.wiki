@@ -61,7 +61,7 @@ public class MyPlugin extends JavaPlugin {
   }
 
   private void registerCommands() {
-    this.getCommand("gad").setExecutor(new GiveDiamondSubcommand("gad", "").toCommandExecutor());
+    this.getCommand("gad").setExecutor(new GiveDiamondSubcommand().toCommandExecutor());
   }
 } 
 ```
