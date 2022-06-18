@@ -13,7 +13,7 @@
   * [Registering parent command](Creating-your-first-subcommand#registering-parent-command)
   * [Using subcommand as CommandExecutor](Creating-your-first-subcommand#using-subcommand-as-commandexecutor)
 
-**Changing subcommand on fail event**
+**Creating subcommand fail listener**
   * [Introduction](Creating-subcommand-fail-listener)
   * [Player without permission listener](Creating-subcommand-fail-listener#player-without-permission-listener)
   * [Subcommand not found listener](Creating-subcommand-fail-listener#subcommand-not-found-listener)
