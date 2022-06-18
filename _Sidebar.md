@@ -6,3 +6,13 @@
     * [Using static class](Creating-your-first-custom-configuration-file#using-static-class)
     * [Using normal class](Creating-your-first-custom-configuration-file#using-normal-class)
 
+**Creating your first subcommand**
+  * [Introduction](Creating-your-first-subcommand)
+  * [Creating subcommand class](Creating-your-first-subcommand#creating-subcommand-class)
+  * [Registering subcommands on parent command](Creating-your-first-subcommand#registering-subcommands-on-parent-command)
+  * [Registering parent command](Creating-your-first-subcommand#registering-parent-command)
+  * [Using subcommand as CommandExecutor](Creating-your-first-subcommand#using-subcommand-as-commandexecutor)
+
+**Changing subcommand on fail event**
+  * [Introduction](Changing-on-subcommand-fail-event)
+
