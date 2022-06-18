@@ -1,4 +1,4 @@
-## Neelix
+[<p align="center"><img src="https://raw.githubusercontent.com/llgava/neelix/main/.github/assets/neelix-logo.png" title="Neelix Icon"></p>](Home)
 
 **Creating your first custom configuration file**
   * [Introduction](Creating-your-first-custom-configuration-file)
