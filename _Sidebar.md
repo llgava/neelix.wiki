@@ -1,6 +1,4 @@
-<br />
 <div align="center"><img align="center" src="https://raw.githubusercontent.com/llgava/neelix/main/.github/assets/neelix-logo.png" title="Neelix Icon"></div>
-<br />
 
 **Creating your first custom configuration file**
   * [Introduction](Creating-your-first-custom-configuration-file)
