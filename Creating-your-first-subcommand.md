@@ -39,7 +39,7 @@ public class MyPlugin extends JavaPlugin {
 
 Commands with subcommands have auto tab complete.
 
-## Registering parent command plugin.yml
+## Registering parent command
 ```yaml
 ...
 commands:
