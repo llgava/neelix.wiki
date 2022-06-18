@@ -1,4 +1,5 @@
-[<div align="center"><img src="https://raw.githubusercontent.com/llgava/neelix/main/.github/assets/neelix-logo.png" align="center" title="Neelix Icon"></div>](Home)
+<br />
+<div align="center"><img align="center" src="https://raw.githubusercontent.com/llgava/neelix/main/.github/assets/neelix-logo.png" title="Neelix Icon"></div>
 
 **Creating your first custom configuration file**
   * [Introduction](Creating-your-first-custom-configuration-file)
