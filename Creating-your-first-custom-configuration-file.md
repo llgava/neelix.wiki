@@ -29,7 +29,7 @@ public class MyPlugin extends JavaPlugin {
   }
 
   public CustomConfig getExampleConfig() {
-    return this.exampleYAML;
+    return exampleYAML;
   }
 } 
 ```
@@ -48,7 +48,7 @@ public class MyPlugin extends JavaPlugin {
   }
 
   public CustomConfig getExampleConfig() {
-    return this.exampleYAML;
+    return exampleYAML;
   }
 } 
 ```
