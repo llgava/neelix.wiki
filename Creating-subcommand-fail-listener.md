@@ -7,7 +7,7 @@ You can create events to be triggered when a subcommand is not executed correctl
 public class MyCustomListener implements Listener {
 
   @EventHandler
-  public void playerWithoutPermission(OnSubcommandFail event) {
+  public void playerWithoutPermission(OnSubcommandFailEvent event) {
     if(event.getFailType() != SubcommandFailType.WITHOUT_PERMISSION_FOR_SUBCOMMAND) return;
 
     Player player = event.getPlayerWithoutPermission();
@@ -25,7 +25,7 @@ public class MyCustomListener implements Listener {
 public class MyCustomListener implements Listener {
 
   @EventHandler
-  public void playerWithoutPermission(OnSubcommandFail event) {
+  public void playerWithoutPermission(OnSubcommandFailEvent event) {
     if(event.getFailType() != SubcommandFailType.SUBCOMMAND_NOT_FOUND) return;
 
     Player player = event.getPlayerWithoutPermission();
