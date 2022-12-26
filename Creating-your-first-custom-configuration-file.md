@@ -39,7 +39,7 @@ public class MyPlugin extends JavaPlugin {
 > main plugin class
 ```java
 public class MyPlugin extends JavaPlugin {
-  private static CustomConfig exampleYAML;
+  private static CustomYamlConfig exampleYAML;
 
   @Override
   public void onEnable() {
