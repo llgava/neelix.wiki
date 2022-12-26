@@ -29,7 +29,7 @@ public class MyPlugin extends JavaPlugin {
   }
 
   public CustomConfig getExampleConfig() {
-    return exampleYAML;
+    return exampleYAML.getConfig();
   }
 } 
 ```
