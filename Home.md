@@ -26,6 +26,6 @@ repositories {
 }
 
 dependencies {
-  implementation 'com.github.llgava:neelix:v0.0.1-SNAPSHOT'
+  implementation 'com.github.llgava:neelix:VERSION'
 }
 ```
