@@ -24,7 +24,8 @@ The `lockedSlots` parameter allows the inventory to block the addition of items 
 It is recommended to save locked slots in a configuration file, for example:
 
 ```yml
-locked-slots: [1, 2, 3, 4, 5, 6, 7, 9, 17, 18, 26, 27, 35, 36, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53] # avoid the inventory border
+# avoid the inventory border
+locked-slots: [1, 2, 3, 4, 5, 6, 7, 9, 17, 18, 26, 27, 35, 36, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53]
 ```
 
 **Remember:** Using locked slots will decrease the amount of items per page.
