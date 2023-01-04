@@ -29,3 +29,14 @@ dependencies {
   implementation 'com.github.llgava:neelix:VERSION'
 }
 ```
+
+## Setup
+
+```java
+public final class MyPlugin extends JavaPlugin {
+  @Override
+  public void onEnable() {
+    Neelix.init(this);
+  }
+}
+```
