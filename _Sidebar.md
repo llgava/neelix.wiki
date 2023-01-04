@@ -22,4 +22,5 @@
 
 **Registering your Inventories**
   * [Introduction](Registering-your-Inventories)
+  * [Creating your first Paginated Inventory](Registering-your-Inventories#creating-your-first-paginated-inventory)
 <br />
