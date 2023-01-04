@@ -36,7 +36,7 @@ dependencies {
 public final class MyPlugin extends JavaPlugin {
   @Override
   public void onEnable() {
-    Neelix.init(this);
+    Neelix.init(this); // or Neelix.initialize(this)
   }
 }
 ```
