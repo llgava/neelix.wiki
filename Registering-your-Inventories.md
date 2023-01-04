@@ -3,7 +3,7 @@ Neelix allows the creation of inventories in a practical way with functionalitie
 ## Creating your first Paginated Inventory
 
 ### Default Paginated Inventory
-Using the default paginated inventory settings will create the default [Navigation Items](#Creating-Navigation-Items) `Material.ARROW` to be added to the top of the inventory.
+Using the default paginated inventory settings will create the default [Navigation Items](#Creating-Navigation-Items) `Material.ARROW` to be added to the top left and right of the inventory.
 
 > main plugin class
 ```java
