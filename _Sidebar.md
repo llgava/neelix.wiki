@@ -20,7 +20,7 @@
   * [Player without permission listener](Creating-subcommand-fail-listener#player-without-permission-listener)
   * [Subcommand not found listener](Creating-subcommand-fail-listener#subcommand-not-found-listener)
 
-**Registering your Inventories** (WIP 🚧)
+**Registering your Inventories** ` WIP 🚧 `
   * [Introduction](Registering-your-Inventories)
   * [Creating your first Paginated Inventory](Registering-your-Inventories#creating-your-first-paginated-inventory)
   * [What is the locked slots parameter?](Registering-your-Inventories#what-is-the-locked-slots-parameter)
