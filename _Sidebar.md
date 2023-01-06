@@ -23,5 +23,7 @@
 **Registering your Inventories** ` WIP 🚧 `
   * [Introduction](Registering-your-Inventories)
   * [Creating your first Paginated Inventory](Registering-your-Inventories#creating-your-first-paginated-inventory)
-  * [What is the locked slots parameter?](Registering-your-Inventories#what-is-the-locked-slots-parameter)
+    * [What is the locked slots parameter?](Registering-your-Inventories#what-is-the-locked-slots-parameter)
+    * [Creating Inventory Items](Registering-your-Inventories#creating-inventory-items)
+    * [Creating Custom Navigation](Registering-your-Inventories#creating-custom-navigation)
 <br />
