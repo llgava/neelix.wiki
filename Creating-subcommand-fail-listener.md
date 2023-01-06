@@ -25,7 +25,7 @@ public class MyCustomListener implements Listener {
 public class MyCustomListener implements Listener {
 
   @EventHandler
-  public void subcommandNotFound(OnSubcommandFailEvent event) {
+  public void subcommandNotFound(SubcommandFailEvent event) {
     if(event.getFailType() != NeelixSubcommandFailType.SUBCOMMAND_NOT_FOUND) return;
 
     Player player = event.getPlayerWithoutPermission();
