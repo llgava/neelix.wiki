@@ -65,7 +65,7 @@ public class MyPlugin extends JavaPlugin {
     Neelix.getInventoryManager().registerInventory(
       new NeelixPaginatedInventory(54, "Minecraft Items", null, items, new NeelixPaginatedNavigation(
         new NextInventoryPageItem(45, generateNavigationItem(Material.ARROW, ">>")),
-        new PreviousInventoryPageItem(45, generateNavigationItem(Material.SPECTRAL_ARROW, "<<"))
+        new PreviousInventoryPageItem(53, generateNavigationItem(Material.SPECTRAL_ARROW, "<<"))
       ))
     );
   }
