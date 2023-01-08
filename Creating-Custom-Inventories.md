@@ -1,8 +1,6 @@
 Neelix allows the creation of inventories in a practical way with functionalities according to the type. It is possible to create `simple` or `paginated` inventories.
 
 ## Creating your first Simple Inventory
-
-### Constructor
 | Parameter   | Type                        | Description                                                        |
 |-------------|-----------------------------|--------------------------------------------------------------------|
 | size        | int                         | The inventory size.                                                |
@@ -25,7 +23,6 @@ public class MyPlugin extends JavaPlugin {
 
 
 ## Creating your first Paginated Inventory
-
 | Parameter   | Type                        | Description                                                        |
 |-------------|-----------------------------|--------------------------------------------------------------------|
 | size        | int                         | The inventory size.                                                |
