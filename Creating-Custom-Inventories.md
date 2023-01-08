@@ -65,7 +65,7 @@ Creating custom items allows the `onClick` event to be fired as soon as clicked 
 > BasicItem class
 ```java
 public class BasicItem extends NeelixInventoryItem {
-  public BasicItem(@Nullable int slot, ItemStack item) {
+  public BasicItem(@Nullable Integer slot, ItemStack item) {
     super(slot, item);
   }
 
