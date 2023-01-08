@@ -20,10 +20,12 @@
   * [Player without permission listener](Creating-subcommand-fail-listener#player-without-permission-listener)
   * [Subcommand not found listener](Creating-subcommand-fail-listener#subcommand-not-found-listener)
 
-**Registering your Inventories** ` WIP 🚧 `
-  * [Introduction](Registering-your-Inventories)
-  * [Creating your first Paginated Inventory](Registering-your-Inventories#creating-your-first-paginated-inventory)
-    * [What is the locked slots parameter?](Registering-your-Inventories#what-is-the-locked-slots-parameter)
-    * [Creating Inventory Items](Registering-your-Inventories#creating-inventory-items)
-    * [Creating Custom Navigation](Registering-your-Inventories#creating-custom-navigation)
+**Creating Custom Inventories** ` WIP 🚧 `
+  * [Introduction](Creating-Custom-Inventories)
+  * [Creating your first Simple Inventory](Creating-Custom-Inventories#creating-your-first-simple-inventory)
+  * [Creating your first Paginated Inventory](Creating-Custom-Inventories#creating-your-first-paginated-inventory)
+  * [What is the locked slots parameter?](Creating-Custom-Inventories#what-is-the-locked-slots-parameter)
+  * [Creating Inventory Items](Creating-Custom-Inventories#creating-inventory-items)
+  * [Creating Custom Navigation](Creating-Custom-Inventories#creating-custom-navigation)
+  * [Registering your inventories](Creating-Custom-Inventories#registering-your-inventories)
 <br />
