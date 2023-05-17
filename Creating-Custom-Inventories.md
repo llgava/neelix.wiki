@@ -1,3 +1,5 @@
+# 🚧 WIP 🚧
+
 Neelix allows the creation of inventories in a practical way with functionalities according to the type. It is possible to create `simple` or `paginated` inventories.
 
 ## Creating your first Simple Inventory
@@ -8,17 +10,34 @@ Neelix allows the creation of inventories in a practical way with functionalitie
 | lockedSlots | List\<Integer>               | Slots that must be blocked. <br />Items cannot be set into locked slots. |
 | items       | List\<[NeelixInventoryItem](https://github.com/llgava/neelix/blame/main/api/src/main/java/net/llgava/inventories/NeelixInventoryItem.java)> | The inventory items.                                               |
 
-> main plugin class
+> inventory class
 ```java
-public class MyPlugin extends JavaPlugin {
-
-  @Override
-  public void onEnable() {
-    Neelix.init(this);
-
-    NeelixSimpleInventory inventory = new NeelixSimpleInventory(54, "Minecraft Items (Simple)", null, items);
+public class MySimpleInventory extends NeelixSimpleInventory {
+  public MySimpleInventory() {
+    super(54, "My Simple Inventory", null, getBlocks());
   }
-}
+
+  private static ArrayList<NeelixInventoryItem> getBlocks() {
+    ArrayList<NeelixInventoryItem> items = new ArrayList<>();
+
+    for (Material material : Material.values()) {
+      if (!material.isBlock()) return;
+
+      ItemStack stack = new ItemStack(material);
+      NeelixInventoryItem item = new NeelixInventoryItem(CONFIRM_SLOT, item) {
+
+        @Override
+        public void onClick(NeelixInventory inventory, Player player, int clickedSlot, ItemStack clickedItem) {
+          player.sendMessage("You received a block!");
+          player.getInventory().addItem(clickedItem);
+        }
+      };
+
+      items.add(item);
+    }
+
+    return items;
+  }
 ```
 
 
@@ -33,15 +52,32 @@ public class MyPlugin extends JavaPlugin {
 
 > main plugin class
 ```java
-public class MyPlugin extends JavaPlugin {
-
-  @Override
-  public void onEnable() {
-    Neelix.init(this);
-
-    NeelixPaginatedInventory inventory = new NeelixPaginatedInventory(54, "Minecraft Items (Paginated)", null, items, new NeelixPaginatedNavigation());
+public class MySimpleInventory extends NeelixSimpleInventory {
+  public MySimpleInventory() {
+    super(54, "My Simple Inventory", null, getItems(), new NeelixPaginatedNavigation());
   }
-}
+
+  private static ArrayList<NeelixInventoryItem> getItems() {
+    ArrayList<NeelixInventoryItem> items = new ArrayList<>();
+
+    for (Material material : Material.values()) {
+      if (material.isBlock()) return;
+
+      ItemStack stack = new ItemStack(material);
+      NeelixInventoryItem item = new NeelixInventoryItem(CONFIRM_SLOT, item) {
+
+        @Override
+        public void onClick(NeelixInventory inventory, Player player, int clickedSlot, ItemStack clickedItem) {
+          player.sendMessage("You received a item!");
+          player.getInventory().addItem(clickedItem);
+        }
+      };
+
+      items.add(item);
+    }
+
+    return items;
+  }
 ```
 
 You can create a default paginated navigation passing no parameters to the [NeelixPaginatedNavigation](https://github.com/llgava/neelix/blame/main/api/src/main/java/net/llgava/inventories/NeelixPaginatedNavigation.java) constructor.
